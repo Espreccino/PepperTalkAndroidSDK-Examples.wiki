@@ -31,4 +31,30 @@ Add ContentProvider to AndroidManifest.xml (Unique authority)
    tools:replace="android:authorities"/>
 ```
 
+#### Permissions
+
+The permissions used in PepperTalk.(fyi)
+We will unbundle the permissions in the future. Depending on which features will be enabled.
+```xml
+    
+    <!-- Network permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    
+    <!-- GCM permissions -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+
+    <!-- Location sharing -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
+   
+    <!-- Image sharing camera and storage -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" />
+
+```
+
 [0]: http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.espreccino%22%20AND%20a%3A%22peppertalk%22
