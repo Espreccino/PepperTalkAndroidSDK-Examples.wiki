@@ -16,20 +16,6 @@ UIPreferences
                 .set();
 ```
 
-Enable InApp Notifications
-
-```java
- Intent intent1 = new Intent(getApplicationContext(), MainActivity.class);
- Uri soundUri = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION);
- PepperTalk.NotificationBuilder builder = new PepperTalk.NotificationBuilder();
- builder.notificationStatIcon(R.mipmap.ic_launcher);
- builder.soundUri(soundUri);
- builder.taskStackBuilder(TaskStackBuilder.create(getApplicationContext())
-                .addNextIntentWithParentStack(intent1));
-
- PepperTalk.getInstance(this).enabledInAppNotifications(builder);
-```
-
 Start a Conversation with user or group
 
 ```java
