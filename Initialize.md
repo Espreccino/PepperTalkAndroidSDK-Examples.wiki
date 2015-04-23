@@ -1,5 +1,9 @@
 ### Initialize PepperTalk
 
+Initialize peppertalk with unique clientId, clientSecret and userId.
+
+User ID will be the primary entry point to peppertalk and will be used as id to send messages.
+
 ```java
  PepperTalk.getInstance(context)
                 .init(clientId, clientSecret, userId)
@@ -7,6 +11,8 @@
 ```
 
 ### UIPreferences
+
+Setup your UI preferences for PepperTalk. Enable/Disable locations or images.
 
 ```java
  PepperTalk.getInstance(context)
@@ -18,6 +24,9 @@
 
 ### Start chat
 
+To start a conversation with a participant (user or group). 
+TopicId and TopicTitle for the conversation.
+
 ```java
  PepperTalk.getInstance(context)
                 .chatWithParticipant(participantId)
@@ -27,6 +36,8 @@
 ```
 
 ### Listen to new messages
+
+Listen to new incoming messages from other users. Useful to update count or user information on your UI.
 
 ```java
  PepperTalk.getInstance(context)
