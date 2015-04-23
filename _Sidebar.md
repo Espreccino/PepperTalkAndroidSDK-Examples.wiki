@@ -1,7 +1,7 @@
-* [Introduction](0)
-* [Getting Started](1)
-* [Init PepperTalk](2)
-* [UI Preferences](3)
+* [Introduction][0]
+* [Getting Started][1]
+* [Init PepperTalk][2]
+* [UI Preferences][3]
 
 
 [0]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki#peppertalk-android-sdk-wiki
