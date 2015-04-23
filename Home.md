@@ -1,7 +1,7 @@
 PepperTalk Android SDK wiki.
 ---------------------------
 
-## Generate ClientID and Client Secret
+# Generate ClientID and Client Secret
 Generate Client ID & Client Secret to authenticate your application with PepperTalk. Follow these steps to generate Client ID & Client Secret:
 * Go to [PepperTalk Console](https://console.getpeppertalk.com/dashboard/signup)
 * Fill in the details and signup
