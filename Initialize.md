@@ -1,4 +1,4 @@
-Initialize PepperTalk
+### Initialize PepperTalk
 
 ```java
  PepperTalk.getInstance(context)
@@ -6,7 +6,7 @@ Initialize PepperTalk
                 .connect();
 ```
 
-UIPreferences
+### UIPreferences
 
 ```java
  PepperTalk.getInstance(context)
@@ -16,7 +16,7 @@ UIPreferences
                 .set();
 ```
 
-Start a Conversation with user or group
+### Start chat
 
 ```java
  PepperTalk.getInstance(context)
@@ -26,9 +26,7 @@ Start a Conversation with user or group
                 .start();
 ```
 
-Message Listener 
-- New Message
-- Unread count
+### Listen to new messages
 
 ```java
  PepperTalk.getInstance(context)
