@@ -33,8 +33,8 @@ Add ContentProvider to AndroidManifest.xml (Unique authority)
 
 #### Permissions
 
-The permissions used in PepperTalk.(fyi)
-We will unbundle the permissions in the future. Depending on which features will be enabled.
+The permissions used in PepperTalk.
+
 ```xml
     
     <!-- Network permissions -->
