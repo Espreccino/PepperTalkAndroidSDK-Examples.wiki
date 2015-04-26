@@ -21,3 +21,22 @@ Setup your UI preferences for PepperTalk. Enable/Disable locations or images.
                 .enableLocations(true)
                 .set();
 ```
+
+### Update User
+
+Update the user initialized with Peppertalk
+
+```java
+  PepperTalk.getInstance(context)
+                .updateUser(userName, imageUrl, new UserCallback() {
+                    @Override
+                    public void onSuccess(com.espreccino.peppertalk.User user) {
+                        Log.d("Sample", user.getName());
+                    }
+
+                    @Override
+                    public void onFail(PepperTalkError error) {
+                        error.printStackTrace();
+                    }
+                });
+```
