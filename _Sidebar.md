@@ -1,14 +1,34 @@
-* [Introduction][0]
-* [Getting Started][1]
-* [Init PepperTalk][2]
-* [UI Preferences][3]
-* [InApp Notifications][4]
-* [GCM Notifications][5]
+* [Introduction][_intro]
+* [Getting Started][_getting_started]
+* [Initialize][_init]
+  * [UI Preferences][_init_ui_prefs]
+  * [Update User][_init_update_user]
+* [Chat][_chat]
+  * [New Message][_chat_new_msg]
+* [Notifications][_notif]
+  * [InApp][_notif_inapp]
+  * [GCM][_notif_gcm]
+* [Groups][_group]
+  * [Create][_group_create]
+  * [Join][_group_join]
+  * [Update][_group_update]
+  * [Leave][_group_leave]
+  * [Delete][_group_delete]
 
+[_intro]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki#peppertalk-android-sdk-wiki
+[_getting_started]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Getting-Started#adding-peppertalk-to-project
+[_init]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Initialize#initialize-peppertalk
+[_init_ui_prefs]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Initialize#uipreferences
+[_init_update_user]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Initialize#update-user
+[_chat]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Chat#start-chat
+[_chat_new_msg]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Chat#listen-to-new-messages
+[_notif]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Notifications
+[_notif_inapp]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Notifications#enable-inapp-notifications
+[_notif_gcm]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Notifications#gcm-notifications
 
-[0]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki#peppertalk-android-sdk-wiki
-[1]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Getting-Started#adding-peppertalk-to-project
-[2]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Initialize#initialize-peppertalk
-[3]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Initialize#uipreferences
-[4]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Notifications#enable-inapp-notifications
-[5]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Notifications#gcm-notifications
+[_group]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Groups#groups
+[_group_create]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Groups#create-group
+[_group_join]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Groups#join-group
+[_group_update]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Groups#update-group
+[_group_leave]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Groups#leave-group
+[_group_delete]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Groups#delete-group
