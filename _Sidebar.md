@@ -1,5 +1,5 @@
 * [Introduction][_intro]
-* [Javadocs][_javadocs]
+* <a href="http://developers.getpeppertalk.com/PepperTalkAndroidSDK/javadocs/0.4.17/" target="_blank">Javadocs</a>
 * [Getting Started][_getting_started]
 * [Initialize][_init]
   * [UI Preferences][_init_ui_prefs]
@@ -17,7 +17,6 @@
   * [Delete][_group_delete]
 
 [_intro]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki#peppertalk-android-sdk-wiki
-[_javadocs]: http://developers.getpeppertalk.com/PepperTalkAndroidSDK/javadocs/0.4.17/
 [_getting_started]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Getting-Started#adding-peppertalk-to-project
 [_init]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Initialize#initialize-peppertalk
 [_init_ui_prefs]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Initialize#uipreferences
