@@ -31,6 +31,11 @@ Add ContentProvider to AndroidManifest.xml (Unique authority)
    tools:replace="android:authorities"/>
 ```
 
+Download the latest aar [here] [1]
+
+Add the dependency to pom.xml [(more info using m2eclipse)] [2]
+Detailed instructions on setting up Eclipse with ADT is [here](eclipse_setup.md)
+
 #### Permissions
 
 The permissions used in PepperTalk.
@@ -58,3 +63,5 @@ The permissions used in PepperTalk.
 ```
 
 [0]: http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.espreccino%22%20AND%20a%3A%22peppertalk%22
+[1]: https://search.maven.org/#browse%7C-793624875 "PepperTalk SNAPSHOT"
+[2]: http://books.sonatype.com/m2eclipse-book/reference/dependencies.html "m2eclipse"
