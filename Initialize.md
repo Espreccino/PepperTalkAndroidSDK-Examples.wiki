@@ -31,7 +31,7 @@ Update the user initialized with Peppertalk
                 .updateUser(userName, imageUrl, new UserCallback() {
                     @Override
                     public void onSuccess(com.espreccino.peppertalk.User user) {
-                        Log.d("Sample", user.getName());
+                        //Updated user
                     }
 
                     @Override
