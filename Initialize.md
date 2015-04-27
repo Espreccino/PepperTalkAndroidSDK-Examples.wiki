@@ -31,12 +31,12 @@ Update the user initialized with Peppertalk
                 .updateUser(userName, imageUrl, new UserCallback() {
                     @Override
                     public void onSuccess(com.espreccino.peppertalk.User user) {
-                        //Updated user
+                        //updated user
                     }
 
                     @Override
                     public void onFail(PepperTalkError error) {
-                        error.printStackTrace();
+                        //failed to update user
                     }
                 });
 ```
