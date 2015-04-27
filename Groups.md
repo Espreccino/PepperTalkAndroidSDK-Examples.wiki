@@ -8,12 +8,12 @@ Create a new group. grpId should start with "grp:"
                 .createGroup(grpId, grpName, grpImgUrl, grpMembersList, new GroupCallback() {
                     @Override
                     public void onSuccess(final com.espreccino.peppertalk.Group group) {
-                                        
+                           //group created
                     }
 
                     @Override
                     public void onFail(PepperTalkError error) {
-                        error.printStackTrace();
+                           //failed to create group
                     }
                 });
 ```
@@ -27,11 +27,12 @@ Join members to an existing group.
                 .joinGroup(grpId, grpMembersList, new GroupCallback() {
                     @Override
                     public void onSuccess(final com.espreccino.peppertalk.Group group) {
-                                        
+                           //joined group
                     }
 
                     @Override
                     public void onFail(PepperTalkError error) {
+                           //failed to join group
                     }
                 });
 ```
@@ -45,12 +46,12 @@ Update an existing group name and image.
                 .updateGroup(grpId, grpName, grpImgUrl, new GroupCallback() {
                     @Override
                     public void onSuccess(final com.espreccino.peppertalk.Group group) {
-                                        
+                           //group updated
                     }
 
                     @Override
                     public void onFail(PepperTalkError error) {
-                        error.printStackTrace();
+                           //failed to update group
                     }
                 });
 ```
@@ -64,11 +65,12 @@ Leave a group.
                 .leaveGroup(grpId, grpMembersList, new GroupCallback() {
                     @Override
                     public void onSuccess(final com.espreccino.peppertalk.Group group) {
-                                        
+                           //successfully left group   
                     }
 
                     @Override
                     public void onFail(PepperTalkError error) {
+                           //failed leaving group
                     }
                 });
 ```
@@ -82,11 +84,12 @@ Delete existing group.
                 .deleteGroup(grpId, new GroupCallback() {
                     @Override
                     public void onSuccess(final com.espreccino.peppertalk.Group group) {
-                                        
+                           //successfully deleted group
                     }
 
                     @Override
                     public void onFail(PepperTalkError error) {
+                           //failed deleting group
                     }
                 });
 ```
