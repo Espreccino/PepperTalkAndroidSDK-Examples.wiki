@@ -1,5 +1,5 @@
 * [Introduction][_intro]
-* <a href="http://developers.getpeppertalk.com/PepperTalkAndroidSDK/javadocs/0.4.17/" target="_blank">Javadocs</a>
+* <a href="http://developers.getpeppertalk.com/PepperTalkAndroidSDK/javadocs/latest/" target="_blank">Javadocs</a>
 * [Getting Started][_getting_started]
 * [Initialize][_init]
   * [UI Preferences][_init_ui_prefs]
