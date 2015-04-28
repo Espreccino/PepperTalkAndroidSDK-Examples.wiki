@@ -1,9 +1,10 @@
 ### Start chat
 
-To start a conversation with a participant (user or group).
-topicId and topicTitle for the conversation.
+To start a conversation with a [Participant][_participant] (user or group).
 
-participantId can be userId or GroupId(should start with "grp:")
+[Topic][_topic] (topicId and topicTitle) for the conversation.
+
+participantId can be a userId or GroupId(should start with "grp:")
 
 ```java
  PepperTalk.getInstance(context)
@@ -30,4 +31,6 @@ Listen to new incoming messages from other users. Useful to update count or user
                 });
 ```
 
+[_participant]: http://developers.getpeppertalk.com/#participant
+[_topic]: http://developers.getpeppertalk.com/#topics
 [_create_group]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Groups#groups
