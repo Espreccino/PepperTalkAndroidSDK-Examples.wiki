@@ -3,7 +3,7 @@
 To start a conversation with a participant (user or group).
 TopicId and TopicTitle for the conversation.
 
-GroupID should start with "grp:"
+participantId can be userId or GroupId(should start with "grp:")
 
 ```java
  PepperTalk.getInstance(context)
@@ -13,6 +13,7 @@ GroupID should start with "grp:"
                 .start();
 ```
 
+More information on [Creating][_create_group] Groups.
 
 ### Listen to new messages
 
@@ -27,3 +28,5 @@ Listen to new incoming messages from other users. Useful to update count or user
                     }
                 });
 ```
+
+[_create_group]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Groups#groups
