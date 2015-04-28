@@ -1,8 +1,6 @@
 ### Start chat
 
-To start a conversation with a [Participant][_participant] (user or group).
-
-[Topic][_topic] (topicId and topicTitle) for the conversation.
+To start a conversation with a [Participant][_participant] (user or group) in [Topic][_topic] (topicId and topicTitle) for the conversation.
 
 participantId can be a userId or GroupId(should start with "grp:")
 
