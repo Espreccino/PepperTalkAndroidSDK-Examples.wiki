@@ -1,7 +1,7 @@
 ### Start chat
 
 To start a conversation with a participant (user or group).
-TopicId and TopicTitle for the conversation.
+topicId and topicTitle for the conversation.
 
 participantId can be userId or GroupId(should start with "grp:")
 
@@ -12,6 +12,7 @@ participantId can be userId or GroupId(should start with "grp:")
                 .topicTitle("Let ride!")
                 .start();
 ```
+
 
 More information on [Creating][_create_group] Groups.
 
