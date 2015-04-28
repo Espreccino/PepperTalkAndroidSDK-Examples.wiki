@@ -6,11 +6,13 @@ Create a PepperTalk.NotificationBuilder with sound uri, notification stat icon a
 Add the parent activity(comes to foreground onBackPressed) to the task stack builder.
 
 ```java
- Intent intent1 = new Intent(getApplicationContext(), MainActivity.class);
  Uri soundUri = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION);
  PepperTalk.NotificationBuilder builder = new PepperTalk.NotificationBuilder();
- builder.notificationStatIcon(R.mipmap.ic_launcher);
+ builder.notificationStatIcon(R.drawable.ic_stat_notification);
  builder.soundUri(soundUri);
+
+ //add activity to backstack
+ Intent intent1 = new Intent(getApplicationContext(), MainActivity.class);
  builder.taskStackBuilder(TaskStackBuilder.create(getApplicationContext())
                 .addNextIntentWithParentStack(intent1));
 
@@ -47,6 +49,7 @@ If the notification is from peppertalk, provide the intent with PepperTalk.Notif
  builder.notificationStatIcon(R.drawable.ic_stat_notification);
  builder.soundUri(soundUri);
  
+ //add activity to backstack
  Intent intent1 = new Intent(getApplicationContext(), MainActivity.class);
  builder.taskStackBuilder(TaskStackBuilder.create(getApplicationContext())
                     .addNextIntentWithParentStack(intent1));
