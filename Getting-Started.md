@@ -5,7 +5,7 @@ You can find the dependency information at [search.maven.org][0]
 
 Gradle dependency 
 ```xml
- compile 'com.espreccino:peppertalk:0.4.17'
+ compile 'com.espreccino:peppertalk:0.5'
 ```
 
 Maven dependency
@@ -13,7 +13,7 @@ Maven dependency
 <dependency>
  <groupId>com.espreccino</groupId>
  <artifactId>peppertalk</artifactId>
- <version>0.4.17</version>
+ <version>0.5</version>
 </dependency>
 ````
 
