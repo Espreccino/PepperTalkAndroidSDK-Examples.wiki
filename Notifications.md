@@ -24,6 +24,12 @@ Add the parent activity(comes to foreground onBackPressed) to the task stack bui
 GCM notifications work if the application is in the background or closed.
 You can register and enable GCM for your application at [developer.google.android][0]
 
+Add the GCM dependency to the build.gradle
+
+```xml
+    compile 'com.google.android.gms:play-services-gcm:7.3.0'
+```
+
 #### Register GCM ID with PepperTalk
 
 ```java
