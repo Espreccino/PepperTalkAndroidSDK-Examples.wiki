@@ -6,6 +6,7 @@
   * [Update User][_init_update_user]
 * [Chat][_chat]
   * [New Message][_chat_new_msg]
+  * [Location][_chat_location]
 * [Notifications][_notif]
   * [InApp][_notif_inapp]
   * [GCM][_notif_gcm]
@@ -21,8 +22,11 @@
 [_init]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Initialize#initialize-peppertalk
 [_init_ui_prefs]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Initialize#uipreferences
 [_init_update_user]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Initialize#update-user
+
 [_chat]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Chat#start-chat
 [_chat_new_msg]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Chat#listen-to-new-messages
+[_chat_location]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Location
+
 [_notif]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Notifications
 [_notif_inapp]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Notifications#enable-inapp-notifications
 [_notif_gcm]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Notifications#gcm-notifications
