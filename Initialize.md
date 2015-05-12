@@ -40,3 +40,39 @@ Update the user initialized with Peppertalk
                     }
                 });
 ```
+
+### Logout
+
+Logout and remove device from PepperTalk.
+
+```java
+   PepperTalk.getInstance(context).logout(new TalkCallback<Void>() {
+                  @Override
+                    public void onSuccess(Void object) {
+
+                    }
+
+                    @Override
+                    public void onFail(PepperTalkError error) {
+
+                    }
+                });
+```
+
+### PepperTalk Initialized
+
+Check if PepperTalk is initialized. Throws Exception.
+```java
+   PepperTalk.getInstance(context).isInitialized()
+```
+
+### PepperTalk Connected
+
+Check if PepperTalk is connected to the server.
+Useful when you want to send custom data.
+
+If PepperTalk is initialized we automatically manage connections.
+
+```java
+   PepperTalk.getInstance(context).isConnected()
+```
