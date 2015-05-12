@@ -6,6 +6,7 @@
   * [Theme][_init_theme]
     * [Color PepperTalk][_init_theme_color_peppertalk]
   * [Update User][_init_update_user]
+  * [Logout][_init_logout]
 * [Chat][_chat]
   * [New Message][_chat_new_msg]
   * [Location][_chat_location]
@@ -29,6 +30,7 @@
 [_init_update_user]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Initialize#update-user
 [_init_theme]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Theme
 [_init_theme_color_peppertalk]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Theme#color-everything-peppertalk
+[_init_logout]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Initialize#logout
 
 [_chat]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Chat#start-chat
 [_chat_new_msg]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Chat#listen-to-new-messages
