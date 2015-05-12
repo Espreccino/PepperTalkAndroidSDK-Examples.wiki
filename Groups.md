@@ -8,7 +8,7 @@ Note: Group Id should start with grp:
 ```java
 
   PepperTalk.getInstance(context)
-                 .getGroup(groupID, new GroupCallback() {
+                 .getGroup(groupId, new GroupCallback() {
                   @Override
                   public void onSuccess(Group group) {
                     //Group info         
@@ -21,10 +21,10 @@ Note: Group Id should start with grp:
 
 ### Create Group
 
-Create a new group. grpId should start with "grp:"
+Create a new group. groupId should start with "grp:"
 ```java
   PepperTalk.getInstance(this)
-                .createGroup(grpId, grpName, grpImgUrl, grpMembersList, new GroupCallback() {
+                .createGroup(groupId, groupName, groupImgUrl, groupMembersList, new GroupCallback() {
                     @Override
                     public void onSuccess(Group group) {
                            //group created
@@ -43,7 +43,7 @@ Join members to an existing group.
 
 ```java
   PepperTalk.getInstance(this)
-                .joinGroup(grpId, grpMembersList, new GroupCallback() {
+                .joinGroup(groupId, groupMembersList, new GroupCallback() {
                     @Override
                     public void onSuccess(Group group) {
                            //joined group
@@ -62,7 +62,7 @@ Update an existing group name and image.
 
 ```java
   PepperTalk.getInstance(this)
-                .updateGroup(grpId, grpName, grpImgUrl, new GroupCallback() {
+                .updateGroup(groupId, groupName, groupImgUrl, new GroupCallback() {
                     @Override
                     public void onSuccess(Group group) {
                            //group updated
@@ -81,7 +81,7 @@ Leave a group.
 
 ```java
   PepperTalk.getInstance(this)
-                .leaveGroup(grpId, grpMembersList, new GroupCallback() {
+                .leaveGroup(groupId, groupMembersList, new GroupCallback() {
                     @Override
                     public void onSuccess(Group group) {
                            //successfully left group   
@@ -100,7 +100,7 @@ Delete existing group.
 
 ```java
   PepperTalk.getInstance(this)
-                .deleteGroup(grpId, new GroupCallback() {
+                .deleteGroup(groupId, new GroupCallback() {
                     @Override
                     public void onSuccess(Group group) {
                            //successfully deleted group
