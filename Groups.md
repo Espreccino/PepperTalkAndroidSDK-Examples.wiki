@@ -1,5 +1,24 @@
 ## Groups
 
+### Get Group Information
+
+Get group information with group id.
+Note: Group Id should start with grp:
+
+```java
+
+  PepperTalk.getInstance(context)
+                 .getGroup(groupID, new GroupCallback() {
+                  @Override
+                  public void onSuccess(Group group) {
+                    //Group info         
+                  }	
+		  @Override
+                  public void onFail(PepperTalkError error) {
+
+                  }});
+```
+
 ### Create Group
 
 Create a new group. grpId should start with "grp:"
