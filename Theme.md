@@ -25,3 +25,12 @@ Set the theme to your UIPreferences
                  .theme(R.style.Theme_Custom)
                  .set();
 ```
+
+#### Color everything PepperTalk
+
+Download [settings_peppertalk.xml][_settings] and save it in your [/res/values][_res_values] folder of your project.
+
+Edit the colors and chat bubbles.
+
+[_settings]: https://raw.githubusercontent.com/Espreccino/PepperTalkAndroidSDK-Examples/master/settings_peppertalk.xml
+[_res_values]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/tree/master/app/src/main/res/values
