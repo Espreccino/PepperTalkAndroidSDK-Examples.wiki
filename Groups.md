@@ -8,15 +8,16 @@ Note: Group Id should start with grp:
 ```java
 
   PepperTalk.getInstance(context)
-                 .getGroup(groupId, new GroupCallback() {
-                  @Override
-                  public void onSuccess(Group group) {
-                    //Group info         
-                  }	
-                  @Override
-                  public void onFail(PepperTalkError error) {
+                .getGroup(groupId, new GroupCallback() {
+                    @Override
+                    public void onSuccess(Group group) {
+                       //Group info         
+                    }	
+                    @Override
+                    public void onFail(PepperTalkError error) {
 
-                  }});
+                    }
+                 });
 ```
 
 ### Create Group
