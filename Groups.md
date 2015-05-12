@@ -26,7 +26,7 @@ Create a new group. grpId should start with "grp:"
   PepperTalk.getInstance(this)
                 .createGroup(grpId, grpName, grpImgUrl, grpMembersList, new GroupCallback() {
                     @Override
-                    public void onSuccess(final com.espreccino.peppertalk.Group group) {
+                    public void onSuccess(Group group) {
                            //group created
                     }
 
@@ -45,7 +45,7 @@ Join members to an existing group.
   PepperTalk.getInstance(this)
                 .joinGroup(grpId, grpMembersList, new GroupCallback() {
                     @Override
-                    public void onSuccess(final com.espreccino.peppertalk.Group group) {
+                    public void onSuccess(Group group) {
                            //joined group
                     }
 
@@ -64,7 +64,7 @@ Update an existing group name and image.
   PepperTalk.getInstance(this)
                 .updateGroup(grpId, grpName, grpImgUrl, new GroupCallback() {
                     @Override
-                    public void onSuccess(final com.espreccino.peppertalk.Group group) {
+                    public void onSuccess(Group group) {
                            //group updated
                     }
 
@@ -83,7 +83,7 @@ Leave a group.
   PepperTalk.getInstance(this)
                 .leaveGroup(grpId, grpMembersList, new GroupCallback() {
                     @Override
-                    public void onSuccess(final com.espreccino.peppertalk.Group group) {
+                    public void onSuccess(Group group) {
                            //successfully left group   
                     }
 
@@ -102,7 +102,7 @@ Delete existing group.
   PepperTalk.getInstance(this)
                 .deleteGroup(grpId, new GroupCallback() {
                     @Override
-                    public void onSuccess(final com.espreccino.peppertalk.Group group) {
+                    public void onSuccess(Group group) {
                            //successfully deleted group
                     }
 
