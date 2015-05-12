@@ -4,6 +4,7 @@
 * [Initialize][_init]
   * [UI Preferences][_init_ui_prefs]
   * [Theme][_init_theme]
+    * [Color PepperTalk][_init_theme_color_peppertalk]
   * [Update User][_init_update_user]
 * [Chat][_chat]
   * [New Message][_chat_new_msg]
@@ -24,6 +25,7 @@
 [_init_ui_prefs]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Initialize#uipreferences
 [_init_update_user]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Initialize#update-user
 [_init_theme]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Theme
+[_init_theme_color_peppertalk]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Theme#color-everything-peppertalk
 
 [_chat]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Chat#start-chat
 [_chat_new_msg]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Chat#listen-to-new-messages
