@@ -13,7 +13,7 @@ Note: Group Id should start with grp:
                   public void onSuccess(Group group) {
                     //Group info         
                   }	
-		  @Override
+                  @Override
                   public void onFail(PepperTalkError error) {
 
                   }});
