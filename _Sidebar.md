@@ -22,6 +22,8 @@
   * [Update][_group_update]
   * [Leave][_group_leave]
   * [Delete][_group_delete]
+* [Mute Participant][_mute_participant]
+* [Block Participant][_block_participant]
 
 [_intro]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki#peppertalk-android-sdk-wiki
 [_getting_started]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Getting-Started#adding-peppertalk-to-project
@@ -50,3 +52,6 @@
 [_group_update]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Groups#update-group
 [_group_leave]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Groups#leave-group
 [_group_delete]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Groups#delete-group
+
+[_mute_participant]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Mute-and-Block-participant#mute-a-participant
+[_block_participant]: https://github.com/Espreccino/PepperTalkAndroidSDK-Examples/wiki/Mute-and-Block-participant#block-a-participant
