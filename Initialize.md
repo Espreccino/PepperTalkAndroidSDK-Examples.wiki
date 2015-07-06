@@ -10,6 +10,19 @@ User ID will be the primary entry point to peppertalk and will be used as id to 
                 .connect();
 ```
 
+Initialize peppertalk using a SSOtoken
+
+```java
+
+  PepperTalk.getInstance(this)
+                    .init(clientId, "userId, new PepperTalk.SSOTokenGenerator() {
+                        @Override
+                        public void getSSOToken(final PepperTalk.SSOTokenGenerator.Callback callback) {
+                            callback.onSuccess(ssoToken);
+                        }
+                    }).connect();
+
+```
 ### UIPreferences
 
 Setup your UI preferences for PepperTalk. Enable/Disable locations or images.
