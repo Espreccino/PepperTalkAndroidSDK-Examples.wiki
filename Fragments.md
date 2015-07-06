@@ -21,13 +21,13 @@ Adding chat fragment using xml and java
 ```java
 
 //find fragment by id in xml and set chat with participant
-```java
   ChatPepperFragment chatPepperFragment = (ChatPepperFragment) getSupportFragmentManager()
 							.findFragmentById(R.id.fragment_chat);
   chatPepperFragment.chatWith(this, to, topicId, topicTitle);
 ```
 
 Chat Fragment Listener
+```java
   //Listen to Participant updates
   chatPepperFragment.setChatFragmentListener(new ChatPepperFragment.ChatFragmentListener() {
         @Override
@@ -36,7 +36,7 @@ Chat Fragment Listener
             updateParticipant(participant);
         }
     });
-
+```
 #### Conversations Fragment
 
 Adding fragment using java only
