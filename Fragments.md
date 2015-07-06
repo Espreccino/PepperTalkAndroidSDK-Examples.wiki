@@ -26,6 +26,16 @@ Adding chat fragment using xml and java
   chatPepperFragment.chatWith(this, to, topicId, topicTitle);
 ```
 
+Chat Fragment Listener
+  //Listen to Participant updates
+  chatPepperFragment.setChatFragmentListener(new ChatPepperFragment.ChatFragmentListener() {
+        @Override
+        void onParticipantInfo(Participant participant) {
+            super.onParticipantInfo(participant);
+            updateParticipant(participant);
+        }
+    });
+
 #### Conversations Fragment
 
 Adding fragment using java only
