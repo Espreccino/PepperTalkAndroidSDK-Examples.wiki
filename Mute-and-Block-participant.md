@@ -19,7 +19,7 @@
   PepperTalk.getInstance(context).blockParticipant(participantId, new UserCallback());
 ```
 
-#### Block a participant
+#### UnBlock a participant
 
 ```java
   //Pass participantId or an array of participantIds[]
